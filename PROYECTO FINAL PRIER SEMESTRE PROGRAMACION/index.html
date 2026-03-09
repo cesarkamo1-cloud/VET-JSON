@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Centro Veterinario J. Taylor</title>
+	<!-- Bootstrap: Estructura de la página -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+	<!-- AOS: Animaciones al bajar -->
+	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+		<!-- FontAwesome: Iconos -->
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+	<!-- Nuestros estilos -->
+	<link rel="stylesheet" href="static/css/styles.css">
+	<style>
+		body {
+			position: relative;
+		}
+	</style>
+</head>
+
+<body>
+	<!-- Barra de arriba que se llena mientras bajas la página -->
+	<div id="scroll-progress-container">
+		<div id="scroll-progress-bar"></div>
+	</div>
+
+	<!-- Fondo animado con huellitas -->
+	<div id="particles-container"></div>
+
+	<!-- Contenedor principal: Aquí va todo el contenido visible -->
+	<div class="container content-wrapper">
+		<div class="row">
+			<header class="col-sm-12 d-flex flex-column align-items-center justify-content-center pv-3">
+				<h1 class="ps-4 text-center mt-3">Centro Veterinario J. Taylor</h1>
+				<img src="https://static.vecteezy.com/system/resources/previews/006/470/430/non_2x/modern-animal-pet-logo-template-free-vector.jpg"
+					alt="Logo del Centro Veterinario J. Taylor" class="logo-img mb-3">
+			</header>
+		</div>
+		<!-- Menú de navegación (Inicio, Productos, etc.) -->
+		<div class="row">
+			<nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm rounded">
+				<div class="container-fluid">
+					<a class="navbar-brand text-white" href="#"></a>
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+						data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+						aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarNavDropdown">
+						<ul class="navbar-nav me-auto">
+							<li class="nav-item">
+								<a class="nav-link active text-white" aria-current="page" href="index.html">Inicio</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link text-white" href="productos.html">Productos</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link text-white" href="servicios.html">Servicios</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link text-white" href="quienessomos.html">Quienes somos</a>
+							</li>
+						</ul>
+						<div class="d-flex">
+							<a href="carrito.html" class="nav-link text-white">
+								<i class="fas fa-shopping-cart"></i>
+								<span id="cart-count" class="badge rounded-pill bg-danger ms-1">0</span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</nav>
+		</div>
+
+		<!-- Carrusel de imágenes (Slider) -->
+		<div class="row">
+			<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+				<div class="carousel-indicators">
+					<button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+						class="active" aria-current="true" aria-label="Slide 1"></button>
+					<button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+						aria-label="Slide 2"></button>
+					<button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+						aria-label="Slide 3"></button>
+				</div>
+				<div class="carousel-inner">
+					<div class="carousel-item active">
+						<img src="https://img.freepik.com/foto-gratis/collaje-mascotas-muy-bonito-aislado_23-2150007427.jpg"
+							class="d-block w-100 rounded" alt="...">
+						<div class="carousel-caption d-none d-md-block">
+							<h3 data-aos="fade-down">Amor y Cuidado Profesional</h3>
+							<p data-aos="fade-up">Tu mascota merece la mejor atención médica y todo nuestro cariño.</p>
+							<a href="#contacto" class="btn btn-light btn-lg rounded-pill fw-bold text-success shadow mt-3">Agendar Cita</a>
+						</div>
+					</div>
+					<div class="carousel-item">
+						<img src="https://okdiario.com/img/2019/06/20/perros-y-gatos_--es-posible-que-convivan-juntos_-1.jpg"
+							class="d-block w-100 rounded" alt="...">
+						<div class="carousel-caption d-none d-md-block">
+							<h3>Tecnología de Vanguardia</h3>
+							<p>Equipos modernos para diagnósticos precisos y tratamientos efectivos.</p>
+							<a href="servicios.html" class="btn btn-light btn-lg rounded-pill fw-bold text-success shadow mt-3">Ver Servicios</a>
+						</div>
+					</div>
+					<div class="carousel-item">
+						<img src="https://st2.depositphotos.com/1177973/5394/i/450/depositphotos_53949945-stock-photo-collage-of-cute-pets-isolated.jpg"
+							class="d-block w-100 rounded" alt="...">
+						<div class="carousel-caption d-none d-md-block">
+							<h3>Todo en un solo lugar</h3>
+							<p>Desde consultas y vacunas hasta guardería y productos especializados.</p>
+							<a href="productos.html" class="btn btn-light btn-lg rounded-pill fw-bold text-success shadow mt-3">Ir a la Tienda</a>
+						</div>
+					</div>
+				</div>
+				<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+					data-bs-slide="prev">
+					<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+					<span class="visually-hidden">Previous</span>
+				</button>
+				<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+					data-bs-slide="next">
+					<span class="carousel-control-next-icon" aria-hidden="true"></span>
+					<span class="visually-hidden">Next</span>
+				</button>
+			</div>
+		</div>
+
+		<!-- Sección de Video -->
+		<section id="video" class="py-5 bg-light text-center">
+			<div class="container">
+				<h2 class="mb-4 text-success" data-aos="fade-up">Conoce nuestro centro veterinario🐾</h2>
+				<div class="ratio ratio-16x9">
+					<iframe src="https://www.youtube.com/embed/P_f84TqaNP0?si=Zzbgb4RCW4QR5HMF"
+						title="YouTube video player" frameborder="0"
+						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+						referrerpolicy="strict-origin-when-cross-origin" title="Video del Centro Veterinario"
+						allowfullscreen>
+					</iframe>
+				</div>
+			</div>
+		</section>
+
+		<!-- Sección de Servicios Destacados -->
+		<section id="servicios" class="py-5 rounded bg-light">
+			<div class="container">
+				<h2 class="text-center mb-5" data-aos="fade-up">Atención Especializada para cada Mascota 🐾</h2>
+
+				<div class="row g-4">
+					<!-- Servicio Caninos -->
+					<div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+						<div class="service-card h-100">
+							<div class="card-img-wrapper">
+								<img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&q=80&w=1000" alt="Servicios Caninos">
+								<div class="service-icon-float"><i class="fas fa-dog"></i></div>
+							</div>
+							<div class="card-body text-center">
+								<h3>Caninos</h3>
+								<p class="text-muted small">Cuidado integral para tu mejor amigo: nutrición, vacunación, peluquería y medicina preventiva. Todo lo que necesita para mover la cola de felicidad.</p>
+								<a href="servicios.html" class="btn btn-outline-success rounded-pill mt-3">Ver Detalles <i class="fas fa-arrow-right ms-2"></i></a>
+							</div>
+						</div>
+					</div>
+
+					<!-- Servicio Felinos -->
+					<div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+						<div class="service-card h-100">
+							<div class="card-img-wrapper">
+								<img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&q=80&w=1000" alt="Servicios Felinos">
+								<div class="service-icon-float"><i class="fas fa-cat"></i></div>
+							</div>
+							<div class="card-body text-center">
+								<h3>Felinos</h3>
+								<p class="text-muted small">Atención especializada para gatos: manejo sin estrés, zonas exclusivas y tratamientos específicos para su bienestar y confort.</p>
+								<a href="servicios.html" class="btn btn-outline-success rounded-pill mt-3">Ver Detalles <i class="fas fa-arrow-right ms-2"></i></a>
+							</div>
+						</div>
+					</div>
+
+					<!-- Servicio Exóticos -->
+					<div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+						<div class="service-card h-100">
+							<div class="card-img-wrapper">
+								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF6yCUlzhIqWSZNNu293sXrBHG9iCKRZi4Hw&s" alt="Animales Exóticos">
+								<div class="service-icon-float"><i class="fas fa-dove"></i></div>
+							</div>
+							<div class="card-body text-center">
+								<h3>Exóticos</h3>
+								<p class="text-muted small">Expertos en especies no convencionales. Asesoría en hábitat, nutrición y medicina especializada para aves, reptiles y pequeños mamíferos.</p>
+								<a href="servicios.html" class="btn btn-outline-success rounded-pill mt-3">Ver Detalles <i class="fas fa-arrow-right ms-2"></i></a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+	<!-- Sección de Testimonios --> <section id="testimonios" class="py-5 bg-light">
+<div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">Lo que dicen nuestros clientes</h2>
+    <div class="row">
+    <div class="col-md-6 mb-4">
+    <div class="testimonial">
+        <p>"EXCELENTE SERVICIO, ME AYUDARON A RESOLVER TODOS MIS PROBEMAS"</p>
+        <strong>Pepe Perez</strong>
+    </div>
+    </div>
+    <div class="col-md-6 mb-4">
+    <div class="testimonial">
+        <p>"Excelentes equipos muy buena calidad" </p>
+        <strong>Maria pizon</strong>
+      </div>
+     </div>
+    </div>
+  </div>
+ </section>
+    <!-- Mapa de Ubicación -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4" data-aos="fade-up">Nuestra Ubicación</h2>
+    <div class="map-container" data-aos="zoom-in">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d254508.392806666!2d-74.24789396366236!3d4.64862592753368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9bfd2da6cb29%3A0x239d635520a33914!2sBogot%C3%A1%2C%20Bogota!5e0!3m2!1sen!2sco!4v1698765432100!5m2!1sen!2sco" 
+        class="google-map-dark" 
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+<!-- Formulario de Contacto -->
+<section id="contacto" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4" data-aos="fade-up">Contáctanos</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="card p-4">
+                    <form id="contactForm" class="needs-validation" novalidate>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="nombre" placeholder="Nombre del Propietario" required>
+                                    <label for="nombre">Nombre del Propietario</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="tel" class="form-control" id="telefono" placeholder="Teléfono de Contacto" required>
+                                    <label for="telefono">Teléfono de Contacto</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="email" class="form-control" id="email" placeholder="Correo Electrónico" required>
+                                    <label for="email">Correo Electrónico</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <select class="form-select" id="motivo" required>
+                                        <option selected disabled value="">Seleccione una opción...</option>
+                                        <option value="cita">Agendar Cita General</option>
+                                        <option value="vacunacion">Vacunación</option>
+                                        <option value="guarderia">Guardería</option>
+                                        <option value="urgencia">Urgencia / Emergencia</option>
+                                        <option value="informacion">Información General</option>
+                                    </select>
+                                    <label for="motivo">Motivo de Consulta</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="mascota" placeholder="Nombre de la Mascota">
+                                    <label for="mascota">Nombre de la Mascota (Opcional)</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <select class="form-select" id="especie">
+                                        <option selected disabled value="">Especie...</option>
+                                        <option value="perro">Perro</option>
+                                        <option value="gato">Gato</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                    <label for="especie">Especie</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <textarea class="form-control" id="mensaje" placeholder="Mensaje" style="height: 120px;" required></textarea>
+                                    <label for="mensaje">Detalles de la consulta</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="terminos" required>
+                                    <label class="form-check-label text-muted small" for="terminos">
+                                        Acepto la política de tratamiento de datos personales.
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-12 text-center mt-4">
+                                <button type="submit" class="btn btn-success btn-lg px-5 py-3 rounded-pill shadow-lg">Enviar Solicitud <i class="fas fa-paper-plane ms-2"></i></button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Pie de página (Footer) -->
+ <footer class="bg-dark text-white">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <h5>Centro Veterinario J. Taylor</h5>
+        <p class="small text-white-50">Dedicados a la salud y felicidad de tus mascotas con un equipo profesional y humano. Tu confianza es nuestra prioridad.</p>
+        <div class="social-icons mt-3">
+          <a href="https://www.facebook.com/?locale=es_LA" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/mascaradenina/reel/DPJjeMZka1m/" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://x.com/?lang=es" target="_blank"><i class="fab fa-twitter"></i></a>
+          <a href="https://co.linkedin.com/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5>Enlaces Rápidos</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html"><i class="fas fa-chevron-right me-2 small"></i>Inicio</a></li>
+          <li><a href="servicios.html"><i class="fas fa-chevron-right me-2 small"></i>Nuestros Servicios</a></li>
+          <li><a href="productos.html"><i class="fas fa-chevron-right me-2 small"></i>Tienda Online</a></li>
+          <li><a href="quienessomos.html"><i class="fas fa-chevron-right me-2 small"></i>Quiénes Somos</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5>Contacto</h5>
+        <ul class="list-unstyled small text-white-50">
+          <li class="mb-2"><i class="fas fa-map-marker-alt me-2 text-success"></i> Calle 123 #45-67, Bogotá</li>
+          <li class="mb-2"><i class="fas fa-phone me-2 text-success"></i> +57 300 123 4567</li>
+          <li class="mb-2"><i class="fas fa-envelope me-2 text-success"></i> contacto@jtaylorvet.com</li>
+          <li><i class="fas fa-clock me-2 text-success"></i> Lun - Sab: 8:00 AM - 8:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <hr class="border-secondary my-4">
+    <div class="text-center small text-white-50">
+      <p class="mb-0">&copy; 2023 Centro Veterinario J. Taylor. Todos los derechos reservados.</p>
+    </div>
+  </div>
+ </footer>
+ <!-- Logos de clientes (Marquesina animada) -->
+ <section class="bg-success py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 text-white" data-aos="fade-up">NUESTROS CLIENTES IMPORTANTES</h2>
+    <div class="marquee">
+      <div class="marquee-content">
+        <img src="https://cdn.prod.website-files.com/604d1d38c2649a4262ae2204/60c3c897f717fd5722ec86bf_logos%20(1).png" alt="" class="mx-2" height="50">
+        <img src="https://omniaestudio.es/wp-content/uploads/2020/10/STARBUCKS-LOGO-1011x1024.png" alt="" class="mx-2" height="50">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/2449px-NASA_logo.svg.png" alt="" class="mx-2" height="50">
+        <img src="https://i.blogs.es/7ab078/coca_cola/450_1000.png" alt="" class="mx-2" height="50">
+        <img src="https://gmz.ae/wp-content/uploads/2024/01/bmw-1-300x300.png" alt="" class="mx-2" height="50">
+        <!--  SEGUNDO BLOQUE DE IMAGUENES -->
+          <img src="https://cdn.prod.website-files.com/604d1d38c2649a4262ae2204/60c3c897f717fd5722ec86bf_logos%20(1).png" alt="" class="mx-2" height="50">
+        <img src="https://omniaestudio.es/wp-content/uploads/2020/10/STARBUCKS-LOGO-1011x1024.png" alt="" class="mx-2" height="50">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/2449px-NASA_logo.svg.png" alt="" class="mx-2" height="50">
+        <img src="https://i.blogs.es/7ab078/coca_cola/450_1000.png" alt="" class="mx-2" height="50">
+        <img src="https://gmz.ae/wp-content/uploads/2024/01/bmw-1-300x300.png" alt="" class="mx-2" height="50">
+      </div>
+    </div>
+  </div>
+ </section>
+ 
+ <!-- Botón para volver arriba -->
+ <button id="back-to-top" title="Volver arriba">
+	<i class="fas fa-arrow-up"></i>
+ </button>
+
+	<!-- Scripts necesarios para que la página funcione -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+		crossorigin="anonymous"></script>
+	<!-- Script de animaciones -->
+	<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+	<script>
+		AOS.init(); // Inicia las animaciones
+	</script>
+	<!-- Nuestro script del carrito -->
+	<script src="static/js/cart.js"></script>
+	<!-- Efectos Visuales (Huellas, menú inteligente, etc.) -->
+	<script src="static/js/particles.js"></script>
+	<script>
+		// Script para simular que el formulario se envía
+		(function () {
+		  'use strict'
+		  var form = document.getElementById('contactForm');
+		  if (form) {
+			form.addEventListener('submit', function (event) {
+				if (!form.checkValidity()) {
+				event.preventDefault();
+				event.stopPropagation();
+				} else {
+					event.preventDefault(); // Previene el envío real para la demo
+					const submitButton = form.querySelector('button[type="submit"]');
+					submitButton.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Enviando...';
+					submitButton.disabled = true;
+
+					// Simula un envío
+					setTimeout(() => {
+						submitButton.innerHTML = '<i class="fas fa-check-circle me-2"></i> ¡Enviado con Éxito!';
+						form.reset();
+						form.classList.remove('was-validated');
+					}, 2000);
+				}
+				form.classList.add('was-validated');
+			}, false);
+		  }
+		})();
+	</script>
+</body>
+
+</html>

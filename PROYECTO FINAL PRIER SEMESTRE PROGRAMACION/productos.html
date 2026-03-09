@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Centro Veterinario J. Taylor</title>
+	<!-- Bootstrap -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+	<!-- Animaciones -->
+	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+	<!-- Iconos -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+	<!-- Estilos -->
+	<link rel="stylesheet" href="static/css/styles.css">
+	<style>
+		body {
+			position: relative; /* Necesario para el posicionamiento del fondo */
+		}
+	</style>
+</head>
+
+<body>
+	<!-- Fondo de huellitas -->
+	<div id="particles-container"></div>
+
+	<div class="container content-wrapper">
+		<div class="row">
+			<header class="col-sm-12 d-flex flex-column align-items-center justify-content-center pv-3">
+				<h1 class="ps-4 text-center mt-3">Centro Veterinario J. Taylor</h1>
+				<img src="https://static.vecteezy.com/system/resources/previews/006/470/430/non_2x/modern-animal-pet-logo-template-free-vector.jpg"
+					alt="Logo del Centro Veterinario J. Taylor" class="logo-img mb-3">
+			</header>
+		</div>
+		<!-- Menú de navegación -->
+		<div class="row">
+			<nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm rounded">
+				<div class="container-fluid">
+					<a class="navbar-brand text-white" href="#"></a>
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+						data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+						aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarNavDropdown">
+						<ul class="navbar-nav me-auto">
+							<li class="nav-item">
+								<a class="nav-link text-white" aria-current="page" href="index.html">Inicio</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link active text-white" href="productos.html">Productos</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link text-white" href="servicios.html">Servicios</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link text-white" href="quienessomos.html">Quienes somos</a>
+							</li>
+						</ul>
+						<div class="d-flex">
+							<a href="carrito.html" class="nav-link text-white">
+								<i class="fas fa-shopping-cart"></i>
+								<span id="cart-count" class="badge rounded-pill bg-danger ms-1">0</span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</nav>
+		</div>
+		<!-- Catálogo de Productos -->
+		
+		<!-- Banner Principal -->
+		<div class="product-hero mt-4" data-aos="zoom-in">
+			<h2 class="mb-3">¡Consiente a tu Mejor Amigo!</h2>
+			<p class="lead mb-4">Selección exclusiva aprobada por nuestros veterinarios. Calidad, diversión y salud en un solo lugar.</p>
+			<a href="#catalogo" class="btn btn-light btn-lg rounded-pill fw-bold text-success shadow">Ver Ofertas Especiales</a>
+		</div>
+
+		<div id="catalogo" class="my-5 text-center">
+			<h3 class="mb-5 text-success fw-bold" data-aos="fade-up">🔥 Lo Más Deseado de la Semana 🔥</h3>
+
+			<div class="row justify-content-center g-4">
+
+				<!-- Producto 1 -->
+				<div class="col-md-3 col-sm-6 mb-4">
+					<div class="card shadow-sm product-card h-100" data-aos="fade-up" data-aos-delay="100">
+						<span class="badge-overlay badge-hot"><i class="fas fa-fire me-1"></i>Más Vendido</span>
+						<img src="https://static-shop.vivapets.com/media/catalog/product/cache/e12a3504b2f0ed30df071ad930a3248d/2/8/2800000736-1.png" class="card-img-top" alt="Pechera roja">
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Pechera AirTrek</h5>
+							<div class="star-rating">
+								<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+							</div>
+							<p class="card-text text-muted small">Máxima comodidad y seguridad para paseos largos.</p>
+							<h5 class="text-success fw-bold mb-3">$159.900 COP</h5>
+							<button class="btn btn-success w-100 mt-auto rounded-pill" onclick="agregarAlCarrito('prod1', 'Pechera AirTrek', 159900)">
+								<i class="fas fa-cart-plus me-2"></i>Lo quiero
+							</button>
+						</div>
+					</div>
+				</div>
+
+				<!-- Producto 2 -->
+				<div class="col-md-3 col-sm-6 mb-4">
+					<div class="card shadow-sm product-card h-100" data-aos="fade-up" data-aos-delay="200">
+						<span class="badge-overlay badge-sale">-20% OFF</span>
+						<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZKDhqOZJ5UO2dd3kGm_s3MGIUYsW5pUwA7w&s" class="card-img-top" alt="Arnés azul">
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Arnés Y-Series</h5>
+							<div class="star-rating">
+								<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+							</div>
+							<p class="card-text text-muted small">Ergonómico y ligero. Ideal para entrenamiento.</p>
+							<h5 class="text-success fw-bold mb-3"><span class="text-muted text-decoration-line-through small me-2">$37.000</span>$29.900 COP</h5>
+							<button class="btn btn-success w-100 mt-auto rounded-pill" onclick="agregarAlCarrito('prod2', 'Arnés Y-Series', 29900)">
+								<i class="fas fa-cart-plus me-2"></i>Aprovechar Oferta
+							</button>
+						</div>
+					</div>
+				</div>
+
+				<!-- Producto 3 -->
+				<div class="col-md-3 col-sm-6 mb-4">
+					<div class="card shadow-sm product-card h-100" data-aos="fade-up" data-aos-delay="300">
+						<span class="badge-overlay badge-new">¡Nuevo!</span>
+						<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDXmELE-QK5I1p4Tk4HQ6fiQQKxY0Bc8aJfQ&s" class="card-img-top" alt="Correa negra">
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Cama tipo domo cat</h5>
+							<div class="star-rating">
+								<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+							</div>
+							<p class="card-text text-muted small">El refugio perfecto y calientito para tu gato.</p>
+							<h5 class="text-success fw-bold mb-3">$97.900 COP</h5>
+							<button class="btn btn-success w-100 mt-auto rounded-pill" onclick="agregarAlCarrito('prod3', 'Cama tipo domo cat', 97900)">
+								<i class="fas fa-cart-plus me-2"></i>Lo quiero
+							</button>
+						</div>
+					</div>
+				</div>
+
+				<!-- Producto 4 -->
+				<div class="col-md-3 col-sm-6 mb-4">
+					<div class="card shadow-sm product-card h-100" data-aos="fade-up" data-aos-delay="400">
+						<img src="https://es.petail.com/petail/2022/04/15/stc1548.png?imageView2/2/format/jp2" class="card-img-top" alt="Collar azul">
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Cama Cubo Premium</h5>
+							<div class="star-rating">
+								<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+							</div>
+							<p class="card-text text-muted small">Diseño moderno que combina con tu hogar.</p>
+							<h5 class="text-success fw-bold mb-3">$174.900 COP</h5>
+							<button class="btn btn-success w-100 mt-auto rounded-pill" onclick="agregarAlCarrito('prod4', 'Cama tipo cubo cat', 174900)">
+								<i class="fas fa-cart-plus me-2"></i>Comprar
+							</button>
+						</div>
+					</div>
+				</div>
+
+				<!-- Fila 2 -->
+				<div class="col-md-3 col-sm-6 mb-4">
+					<div class="card shadow-sm product-card h-100" data-aos="fade-up">
+						<span class="badge-overlay badge-sale">2x1</span>
+						<img src="https://ecuador.vanderpet.com/wp-content/uploads/2025/08/GMR078.png" class="card-img-top" alt="Pechera roja">
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Juguete Mordedor</h5>
+							<p class="card-text text-muted small">Resistente y divertido. Ayuda a limpiar sus dientes.</p>
+							<h5 class="text-success fw-bold mb-3">$19.900 COP</h5>
+							<button class="btn btn-success w-100 mt-auto rounded-pill" onclick="agregarAlCarrito('prod5', 'Juguete Para Perro', 19900)">Agregar</button>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-3 col-sm-6 mb-4">
+					<div class="card shadow-sm product-card h-100" data-aos="fade-up">
+						<span class="badge-overlay badge-new">Trend</span>
+						<img src="https://silyconpet.net/cdn/shop/products/91HNXIgWjjL._AC_SL1500_1024x1024@2x.jpg?v=1603926885" class="card-img-top" alt="Arnés azul">
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Varita para Gatos</h5>
+							<p class="card-text text-muted small">Horas de diversión garantizada para tu felino.</p>
+							<h5 class="text-success fw-bold mb-3">$19.900 COP</h5>
+							<button class="btn btn-success w-100 mt-auto rounded-pill" onclick="agregarAlCarrito('prod6', 'Juguete Para Gato', 19900)">Agregar</button>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-3 col-sm-6 mb-4">
+					<div class="card shadow-sm product-card h-100" data-aos="fade-up">
+						<img src="https://www.gabrica.co/wp-content/uploads/2024/08/latmax-1.png" class="card-img-top" alt="Correa negra">
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Nutrición Canina Pro</h5>
+							<p class="card-text text-muted small">Alimento balanceado premium para todas las razas.</p>
+							<h5 class="text-success fw-bold mb-3">$97.900 COP</h5>
+							<button class="btn btn-success w-100 mt-auto rounded-pill" onclick="agregarAlCarrito('prod7', 'Comida Para Perro', 97900)">Agregar</button>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-3 col-sm-6 mb-4">
+					<div class="card shadow-sm product-card h-100" data-aos="fade-up">
+						<img src="https://www.mycalibra.cl/data/images-md/2434-granule-cat-life.png" class="card-img-top" alt="Collar azul">
+						<div class="card-body d-flex flex-column">
+							<h5 class="card-title">Nutrición Felina Vital</h5>
+							<p class="card-text text-muted small">Fórmula especial para el cuidado urinario y pelaje.</p>
+							<h5 class="text-success fw-bold mb-3">$94.900 COP</h5>
+							<button class="btn btn-success w-100 mt-auto rounded-pill" onclick="agregarAlCarrito('prod8', 'Comida Para Gato', 94900)">Agregar</button>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+
+		<!-- Sección de Confianza -->
+		<div class="features-section mb-5">
+			<div class="row text-center">
+				<div class="col-md-4 feature-box" data-aos="fade-up" data-aos-delay="0">
+					<i class="fas fa-truck-fast"></i>
+					<h5>Envíos Rápidos y Seguros</h5>
+					<p class="text-muted small">Recibe tus productos en la puerta de tu casa en tiempo récord.</p>
+				</div>
+				<div class="col-md-4 feature-box" data-aos="fade-up" data-aos-delay="100">
+					<i class="fas fa-user-md"></i>
+					<h5>Aprobado por Veterinarios</h5>
+					<p class="text-muted small">Solo vendemos productos que usaríamos con nuestras propias mascotas.</p>
+				</div>
+				<div class="col-md-4 feature-box" data-aos="fade-up" data-aos-delay="200">
+					<i class="fas fa-shield-heart"></i>
+					<h5>Garantía de Satisfacción</h5>
+					<p class="text-muted small">Si a tu mascota no le encanta, te ayudamos a cambiarlo.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<!-- Pie de página -->
+	<footer class="bg-dark text-white">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-4 mb-4">
+					<h5>Centro Veterinario J. Taylor</h5>
+					<p class="small text-white-50">Dedicados a la salud y felicidad de tus mascotas con un equipo profesional y humano. Tu confianza es nuestra prioridad.</p>
+					<div class="social-icons mt-3">
+						<a href="https://www.facebook.com/?locale=es_LA" target="_blank"><i class="fab fa-facebook-f"></i></a>
+						<a href="https://www.instagram.com/mascaradenina/reel/DPJjeMZka1m/" target="_blank"><i class="fab fa-instagram"></i></a>
+						<a href="https://x.com/?lang=es" target="_blank"><i class="fab fa-twitter"></i></a>
+						<a href="https://co.linkedin.com/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+					</div>
+				</div>
+				<div class="col-md-4 mb-4">
+					<h5>Enlaces Rápidos</h5>
+					<ul class="list-unstyled">
+						<li><a href="index.html"><i class="fas fa-chevron-right me-2 small"></i>Inicio</a></li>
+						<li><a href="servicios.html"><i class="fas fa-chevron-right me-2 small"></i>Nuestros Servicios</a></li>
+						<li><a href="productos.html"><i class="fas fa-chevron-right me-2 small"></i>Tienda Online</a></li>
+						<li><a href="quienessomos.html"><i class="fas fa-chevron-right me-2 small"></i>Quiénes Somos</a></li>
+					</ul>
+				</div>
+				<div class="col-md-4 mb-4">
+					<h5>Contacto</h5>
+					<ul class="list-unstyled small text-white-50">
+						<li class="mb-2"><i class="fas fa-map-marker-alt me-2 text-success"></i> Calle 123 #45-67, Bogotá</li>
+						<li class="mb-2"><i class="fas fa-phone me-2 text-success"></i> +57 300 123 4567</li>
+						<li class="mb-2"><i class="fas fa-envelope me-2 text-success"></i> contacto@jtaylorvet.com</li>
+						<li><i class="fas fa-clock me-2 text-success"></i> Lun - Sab: 8:00 AM - 8:00 PM</li>
+					</ul>
+				</div>
+			</div>
+			<hr class="border-secondary my-4">
+			<div class="text-center small text-white-50">
+				<p class="mb-0">&copy; 2023 Centro Veterinario J. Taylor. Todos los derechos reservados.</p>
+			</div>
+		</div>
+	</footer>
+
+	<!-- Scripts -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+		crossorigin="anonymous"></script>
+	<!-- Animaciones -->
+	<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+	<!-- Carrito -->
+	<script src="static/js/cart.js"></script>
+	<!-- Efectos Visuales -->
+	<script src="static/js/particles.js"></script>
+</body>
+
+</html>
